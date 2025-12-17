@@ -1,0 +1,9 @@
+.env
+sales.db
+__pycache__/
+*.pyc
+.marimo/
+__marimo__/
+ai.md
+app.pdf
+sales.db
