@@ -2,39 +2,49 @@
 
 A natural language interface for querying sales data using FastMCP, SQLite, and Marimo.
 
+## State
+
+- [ ] For testing purposes, we currently use SQLite as the DB
+- [ ] Includes schema validation (which can be further tested)
+- [ ] The presentation of SQL could be suppressed and only the output made visible
+
+![alt text](misc/app_01.png)
+![alt text](misc/app_02.png)
+![alt text](misc/app_03.png)
+
 ## Setup
 
-1. Install dependencies:
-```bash
-pip install -r requirements.txt
-```
+- Install dependencies
+  ```bash
+  pip install -r requirements.txt
+  ```
 
-2. Create `.env` file with your Gemini API key:
-```bash
-cp .env.example .env
-# Edit .env and add your GOOGLE_API_KEY
-```
+-  Create `.env` file with your Gemini API key:
+  ```bash
+  cp .env.example .env
+  # Edit .env and add your GOOGLE_API_KEY
+  ```
 
-3. Initialize the database:
-```bash
-python init_db.py
-```
+- Initialize the database:
+  ```bash
+  python init_db.py
+  ```
 
-4. Start the MCP server (in one terminal):
-```bash
-python mcp_server.py
-```
+- Start the MCP server (in one terminal):
+  ```bash
+  python mcp_server.py
+  ```
 
-5. Start the Marimo web interface (in terminal 2):
-```bash
-marimo edit app.py
-```
+- Start the Marimo web interface (in terminal 2):
+  ```bash
+  marimo edit app.py
+  ```
 
-6. Open your browser and navigate to the URL shown by Marimo (typically http://localhost:2718)
-```bash
-# or
-marimo run app.py
-```
+- Open your browser and navigate to the URL shown by Marimo (typically http://localhost:2718)
+  ```bash
+  # or
+  marimo run app.py
+  ```
 
 ## Usage
 
