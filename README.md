@@ -2,6 +2,8 @@
 
 A natural language interface for querying sales data using FastMCP, SQLite, and Marimo.
 
+DEPRECATED: Replaced by sales-assistant-2
+
 ## State
 
 - [ ] For testing purposes, we currently use SQLite as the DB
